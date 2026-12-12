@@ -21,7 +21,7 @@ PACK_KEYS = {
     "practice", "jurisdiction", "source", "workflows", "required_connectors",
 }
 # MikeGC refuses to import a catalog that is missing any of these defaults
-# (DEFAULT_WORKFLOWS in mikegc's backend/src/lib/workflowCatalogSource.ts).
+# (DEFAULT_SKILLS in mikegc's backend/src/lib/skillCatalogSource.ts).
 REQUIRED_SYSTEM_WORKFLOWS = {
     "assistant-workflows/proofread",
     "assistant-workflows/compare-documents",
