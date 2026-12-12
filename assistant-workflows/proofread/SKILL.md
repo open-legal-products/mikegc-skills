@@ -11,10 +11,10 @@ metadata:
   mike-availability: "system"
   practice: "General Transactions"
   jurisdictions: "General"
-  source-repository: "Open-Legal-Products/mike-workflows"
+  source-repository: "Open-Legal-Products/mike-skills"
   source-revision: "20bed204ce9ef07e1bc2df0b16b35ee8ad997fb1"
   source-path: "assistant-workflows/proofread"
-  source-url: "https://github.com/Open-Legal-Products/mike-workflows/tree/20bed204ce9ef07e1bc2df0b16b35ee8ad997fb1/assistant-workflows/proofread"
+  source-url: "https://github.com/Open-Legal-Products/mike-skills/tree/20bed204ce9ef07e1bc2df0b16b35ee8ad997fb1/assistant-workflows/proofread"
 ---
 # Proofread
 
