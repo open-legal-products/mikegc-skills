@@ -1,15 +1,16 @@
-MikeGC Legal Workflows
+MikeGC Legal Skills
 Copyright 2026 MikeGC contributors
 
 This product is licensed under the Apache License, Version 2.0. See LICENSE.
 
 The schemas and validation tooling in workflow-schema/ are adapted from
-Mike Legal Workflows (https://github.com/Open-Legal-Products/mike-workflows,
+Mike Legal Skills, then named Mike Legal Workflows
+(https://github.com/Open-Legal-Products/mike-skills,
 revision 20bed204ce9ef07e1bc2df0b16b35ee8ad997fb1), Copyright (c) 2026 Mike,
-licensed under the MIT License. See third-party-licenses/mike-workflows-MIT.txt.
+licensed under the MIT License. See third-party-licenses/mike-skills-MIT.txt.
 The schema titles and descriptions were modified to refer to MikeGC.
 
-The following workflows are copied from Mike Legal Workflows at the same
+The following skills are copied from Mike Legal Skills at the same
 revision under the MIT License, with source metadata added to their SKILL.md
 frontmatter:
 

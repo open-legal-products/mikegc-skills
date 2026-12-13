@@ -1,5 +1,5 @@
 "$schema": "https://json-schema.org/draft/2020-12/schema"
-title: "MikeGC workflow pack metadata"
+title: "MikeGC skill pack metadata"
 type: object
 additionalProperties: false
 required:
